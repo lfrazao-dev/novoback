@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "nome": "Notebook Dell Inspirion",
+        "preco":3500
+    },
+    {
+        "id": 1,
+        "nome": "Mouse Logitech",
+        "preco":120
+    },
+    {
+        "id": 1,
+        "nome": "Teclado Mecânico",
+        "preco":250
+    }
+]
